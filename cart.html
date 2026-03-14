@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Carrito</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<h2>🛒 Tu carrito</h2>
+
+<button onclick="goHome()">Volver al inicio</button>
+
+</header>
+
+<div class="cartContainer">
+
+<table>
+
+<thead>
+<tr>
+<th>Producto</th>
+<th>Precio</th>
+<th>Acción</th>
+</tr>
+</thead>
+
+<tbody id="cartItems"></tbody>
+
+</table>
+
+<h3 id="total"></h3>
+
+<button class="clearBtn" onclick="clearCart()">Vaciar carrito</button>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
